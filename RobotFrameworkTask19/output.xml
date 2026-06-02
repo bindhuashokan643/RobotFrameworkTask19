@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.13 on win32)" generated="2026-06-03T00:29:29.734449" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Test" source="C:\Users\Rishu\PycharmProjects\RobotFrameworkTask19\tests\login_test.robot">
+<test id="s1-t1" name="Verify User Can Login And Logout" line="5">
+<kw name="Open Application" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-03T00:29:30.359634" level="INFO">Opening browser 'Chrome' to base url 'https://robotsparebinindustries.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-03T00:29:30.359251" elapsed="3.319453"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-03T00:29:33.679219" elapsed="0.038020"/>
+</kw>
+<status status="PASS" start="2026-06-03T00:29:30.358184" elapsed="3.359287"/>
+</kw>
+<kw name="Login To Application" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-03T00:29:33.720118" level="INFO">Typing text 'maria' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-03T00:29:33.718989" elapsed="0.231127"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-06-03T00:29:33.951393" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-06-03T00:29:34.033434" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-03T00:29:33.950541" elapsed="0.219951"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-03T00:29:34.171266" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>xpath=//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-03T00:29:34.170831" elapsed="0.205718"/>
+</kw>
+<status status="PASS" start="2026-06-03T00:29:33.718188" elapsed="0.658607"/>
+</kw>
+<kw name="Verify Login Successful" owner="keywords">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<msg time="2026-06-03T00:29:54.621845" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-16.png"&gt;&lt;img src="selenium-screenshot-16.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-03T00:29:54.622126" level="FAIL">Element 'xpath=//a[contains(text(),'Orders')]' did not appear in 20 seconds.</msg>
+<arg>xpath=//a[contains(text(),'Orders')]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="FAIL" start="2026-06-03T00:29:34.377876" elapsed="20.248728">Element 'xpath=//a[contains(text(),'Orders')]' did not appear in 20 seconds.</status>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Login Successful</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-06-03T00:29:54.627006" elapsed="0.000090"/>
+</kw>
+<status status="FAIL" start="2026-06-03T00:29:34.377331" elapsed="20.250043">Element 'xpath=//a[contains(text(),'Orders')]' did not appear in 20 seconds.</status>
+</kw>
+<kw name="Logout From Application" owner="keywords">
+<status status="NOT RUN" start="2026-06-03T00:29:54.628078" elapsed="0.000091"/>
+</kw>
+<status status="FAIL" start="2026-06-03T00:29:30.357111" elapsed="24.271652">Element 'xpath=//a[contains(text(),'Orders')]' did not appear in 20 seconds.</status>
+</test>
+<status status="FAIL" start="2026-06-03T00:29:29.737092" elapsed="24.893545"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Test" id="s1" pass="0" fail="1" skip="0">Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
